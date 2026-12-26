@@ -6,24 +6,46 @@
 <link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
 <meta property="og:title" content="Paranormal Audio Lab · GhostTape">
 <meta property="og:image" content="https://bigbangking.github.io/GhostTape/feature.png">
+<script src="listen.js" defer></script>
 </head><body>
+<a class="skip" href="#main">Skip to content</a>
 <header><a class="logo" href="./"><img src="icon.png" width="40" height="40" alt="">GhostTape</a>
-<nav><a href="./#guide">Guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav></header>
-<main><section class="hero"><div>
+<nav aria-label="Main"><a href="#guide">Guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav></header>
+<main id="main"><section class="hero"><div>
 <h1>GhostTape</h1><h2>Paranormal Audio Lab</h2>
 <p>GhostTape is a free offline recorder for Android. Mark a sound, play it backwards and listen to one frequency band at a time.</p>
-<a class="button" href="#guide">Explore the recorder ↓</a></div>
-<img class="phone" src="recorder.png" alt="GhostTape recorder with two machined silver reels and five transport controls"></section>
-<section id="guide"><h2>From a room tone to a clip</h2>
+<div class="actions"><a class="button" href="#listen">Hear a sample edit</a><a href="#guide">Recording guide</a></div></div>
+<img class="phone" width="1080" height="1920" fetchpriority="high" src="recorder.png" alt="GhostTape recorder with two machined silver reels and five transport controls"></section>
+<section id="listen" aria-labelledby="hear">
+<h2 id="hear">Hear what changes</h2>
+<p>Start at low volume. Listen for the higher of the two test tones, then compare it with the clip exported from GhostTape.</p>
+<div class="samples">
+<div class="sample">
+<h3 id="original">Two-tone test</h3>
+<div class="trace"><img src="original.svg" alt="Two separate bursts of sound, one on each side of the two-second mark." width="480" height="160"></div>
+<p>The first two seconds contain a 410 Hz tone. The next two contain a 2,300 Hz tone.</p>
+<audio aria-labelledby="original" controls preload="metadata" src="original.wav"></audio>
+<a class="failure" hidden href="original.wav" download>Download the WAV if playback fails</a>
+</div>
+<div class="sample">
+<h3 id="edited">GhostTape export</h3>
+<div class="trace"><img src="edited.svg" alt="One burst of sound in the exported two seconds." width="480" height="160"></div>
+<p>We selected seconds 2–4, isolated the mid band and exported the audio in reverse.</p>
+<audio aria-labelledby="edited" controls preload="metadata" src="edited.wav"></audio>
+<a class="failure" hidden href="edited.wav" download>Download the WAV if playback fails</a>
+</div>
+</div>
+</section>
+<section id="guide"><h2>How to save a short clip</h2>
 <div class="steps">
-<div><b>01 &nbsp; Record</b><p>Tap the red button to begin. Try Smart Record for quieter rooms. It keeps up to two seconds of audio before a sound crosses the threshold.</p></div>
-<div><b>02 &nbsp; Review</b><p>Choose Analysis, tap a marker and adjust the selection handles. Use the loop and direction controls to hear the same passage both ways.</p></div>
+<div><b>01 &nbsp; Record</b><p>Tap the red button. While audio is saving, tap Mark sound to bookmark a moment. Press the square to finish.</p></div>
+<div><b>02 &nbsp; Review</b><p>In Analysis, tap the bookmark. Drag the green handles to include a little room tone on each side. Loop the selection or play it in reverse.</p></div>
 <div><b>03 &nbsp; Compare</b><p>Isolate a band in Channels &amp; Filters. Switch between Original and Processed, then export just the selection.</p></div>
 </div></section>
-<section><h2>Listen and look closer</h2>
-<div class="gallery"><figure><img loading="lazy" src="analysis.png" alt="Spectrogram of two test tones"><figcaption>Sound analysis</figcaption></figure>
-<figure><img loading="lazy" src="lab.png" alt="Controls for pitch, speed and formant shift"><figcaption>Audio Lab</figcaption></figure>
-<figure><img loading="lazy" src="filters.png" alt="Stereo channel mixer and frequency separator"><figcaption>Channels &amp; Filters</figcaption></figure></div>
+<section><h2>Inside the audio lab</h2>
+<div class="gallery"><figure><img width="1080" height="1920" loading="lazy" src="analysis.png" alt="Spectrogram of two test tones"><figcaption><b>Analysis</b><br>Find a sound by its time and frequency.</figcaption></figure>
+<figure><img width="1080" height="1920" loading="lazy" src="lab.png" alt="Controls for pitch, speed and formant shift"><figcaption><b>Audio Lab</b><br>Slow down the clip or change its pitch.</figcaption></figure>
+<figure><img width="1080" height="1920" loading="lazy" src="filters.png" alt="Stereo channel mixer and frequency separator"><figcaption><b>Channels &amp; Filters</b><br>Hear one channel or frequency band.</figcaption></figure></div>
 <p>These screens show a two-tone test recording. For entertainment. Sound markers can have ordinary causes. The EMF display is simulated.</p></section>
 <section><h2>Your recordings stay with you.</h2><p>Free to use, with no account, ads or analytics. Export or share only when you choose. <a href="privacy.html">Read the privacy policy.</a></p></section></main>
 <footer><span>© 2026 Big Bang Software</span><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms and conditions</a><a href="support.html">Support</a></footer></body></html>
